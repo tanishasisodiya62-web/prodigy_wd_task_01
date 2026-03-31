@@ -1,0 +1,157 @@
+/* ***************** header ************ */
+body {
+  margin: 100px;
+  padding-top: 250px;
+}
+
+.container {
+  background-color: #0d5abf;
+  height: 250px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  transition: 0.3s;
+}
+
+.container.scrolled{
+  background-color: rgb(140, 174, 238);
+}
+
+.logo {
+  height: 60px;
+  padding: 10px; 
+}
+
+.menu {
+  word-spacing: 20px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.menu a{
+  color:whitesmoke;
+  text-decoration: none;
+  display: inline;
+  cursor: pointer;
+  position: relative;
+  bottom: 60px;
+}
+
+.menu a:hover {
+  background-color: lightslategray;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+h4 {
+  color: #ffffff;
+  text-align: center;
+}
+
+.menu-icon{
+font-size:28px;
+color:white;
+cursor:pointer;
+position: absolute;
+top: 20px;
+right: 40px;
+}
+
+.menubar{
+  position: fixed;
+  top: 0;
+  right: -200px;
+  width: 200px;
+  height: 100%;
+  background: white;
+  padding-top: 60px;
+  transition: 0.3s;
+}
+
+.menubar a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.menubar a:hover{
+    background: whitesmoke;
+}
+
+.close-btn{
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* ************ main ************** */
+.container1 {
+  display: flex; 
+}
+
+.box {
+  margin-top: 50px;
+  width: 40%;
+  height: 600px;
+  background-color: whitesmoke;
+  margin: 30px;
+  padding-top: 50px;
+  padding-left: 50px;
+  padding-right: 50px; 
+}  
+
+.box1 {
+  height: 30px;
+  width: 100px;
+  background-color: #0d5abf;
+  text-align: center;
+  align-items: center;
+  top: 50px;
+  color: #ffffff;
+}
+
+.tag {
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--white);
+    background: var(--primary-color);
+    padding: 5px 20px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.heading {
+  font-size: 50px;
+  margin-top: 40px;
+}
+
+.box2 {
+  margin-top: 50px;
+  width: 40%;
+  height: 600px;
+  background-color: whitesmoke;
+  margin: 30px;
+  padding-top: 50px;
+  padding-left: 50px;
+  padding-right: 50px; 
+}  
+
+
+.aboutus {
+  align-content: end;
+}
+
+
+
+p {
+  font-size: 20px;
+  margin-top: 50px;
+}
